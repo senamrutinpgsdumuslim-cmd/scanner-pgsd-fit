@@ -10,9 +10,50 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="css/portal.css">
+
+<style id="guru2026-styles">
+#guru2026-overlay{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:22px;background:radial-gradient(circle at 50% 35%,rgba(54,37,91,.84),rgba(9,13,34,.97) 72%);overflow:hidden;isolation:isolate}
+#guru2026-overlay.guru2026-show{display:flex;animation:guru2026-fade-in .55s ease both}
+#guru2026-overlay .guru2026-glow{position:absolute;width:min(80vw,650px);height:min(80vw,650px);border-radius:50%;background:radial-gradient(circle,rgba(255,211,112,.24),rgba(255,211,112,0) 68%);filter:blur(8px);animation:guru2026-pulse 3s ease-in-out infinite;z-index:-1}
+#guru2026-overlay .guru2026-card{position:relative;width:min(650px,100%);padding:clamp(30px,6vw,58px) 24px;text-align:center;color:#fff;border:1px solid rgba(255,226,157,.55);border-radius:28px;background:linear-gradient(145deg,rgba(42,37,76,.91),rgba(17,25,55,.94));box-shadow:0 24px 90px rgba(0,0,0,.45),inset 0 0 45px rgba(255,220,150,.07);backdrop-filter:blur(12px);animation:guru2026-card-in .9s cubic-bezier(.2,.8,.2,1) both}
+#guru2026-overlay .guru2026-kicker{display:inline-block;padding:8px 15px;border:1px solid rgba(255,220,150,.55);border-radius:99px;color:#ffe6ae;font-size:11px;font-weight:800;letter-spacing:2.5px}
+#guru2026-overlay .guru2026-icon{font-size:clamp(38px,8vw,66px);margin:17px 0 8px;filter:drop-shadow(0 0 18px rgba(255,216,132,.5));animation:guru2026-float 3s ease-in-out infinite}
+#guru2026-overlay h1{margin:8px 0 10px;font-size:clamp(30px,7vw,54px);line-height:1.12;font-weight:800;letter-spacing:-1.5px;background:linear-gradient(100deg,#fff4d4,#ffd16e,#fff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#guru2026-overlay .guru2026-date{margin:0 0 20px;color:#ffdf9c;font-size:13px;font-weight:700;letter-spacing:3px}
+#guru2026-overlay .guru2026-message{max-width:490px;margin:0 auto;color:#f4f1ff;font-size:clamp(14px,2.5vw,17px);line-height:1.85}
+#guru2026-overlay .guru2026-sign{margin:22px 0 25px;color:#ffe5ae;font-size:13px;font-weight:700;letter-spacing:1px}
+#guru2026-overlay .guru2026-enter{border:0;border-radius:999px;padding:14px 28px;background:linear-gradient(100deg,#f7c66b,#ffe6a8);color:#302447;font-size:13px;font-weight:800;letter-spacing:1px;cursor:pointer;box-shadow:0 8px 28px rgba(247,198,107,.25);transition:transform .2s,box-shadow .2s}
+#guru2026-overlay .guru2026-enter:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(247,198,107,.4)}
+#guru2026-overlay .guru2026-skip{display:block;margin:15px auto 0;border:0;background:transparent;color:rgba(255,255,255,.7);font-size:12px;cursor:pointer}
+#guru2026-overlay .guru2026-particle{position:absolute;top:-15px;width:9px;height:13px;border-radius:2px;opacity:.9;pointer-events:none;animation:guru2026-fall linear forwards}
+#guru2026-overlay .guru2026-spark{position:absolute;color:#ffe6a8;font-size:17px;pointer-events:none;animation:guru2026-twinkle 2s ease-in-out infinite}
+@keyframes guru2026-fade-in{from{opacity:0}to{opacity:1}}
+@keyframes guru2026-card-in{from{opacity:0;transform:translateY(24px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes guru2026-pulse{0%,100%{transform:scale(.9);opacity:.6}50%{transform:scale(1.12);opacity:1}}
+@keyframes guru2026-float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-9px) rotate(4deg)}}
+@keyframes guru2026-fall{to{transform:translate3d(var(--guru2026-drift),110vh,0) rotate(760deg);opacity:0}}
+@keyframes guru2026-twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
+@media(prefers-reduced-motion:reduce){#guru2026-overlay *,#guru2026-overlay *:before,#guru2026-overlay *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+
 </head>
 
 <body>
+
+<div id="guru2026-overlay" role="dialog" aria-modal="true" aria-labelledby="guru2026-title" aria-describedby="guru2026-desc" aria-hidden="true">
+ <div class="guru2026-glow" aria-hidden="true"></div>
+ <div class="guru2026-card">
+  <span class="guru2026-kicker">APRESIASI UNTUK PARA PENDIDIK</span>
+  <div class="guru2026-icon" aria-hidden="true">🌷✨📚</div>
+  <h1 id="guru2026-title">Selamat Hari Guru Nasional</h1>
+  <p class="guru2026-date">25 NOVEMBER 2026</p>
+  <p class="guru2026-message" id="guru2026-desc">Terima kasih kepada seluruh guru yang tak pernah lelah membimbing, menginspirasi, dan menyalakan semangat belajar. Setiap ilmu dan ketulusan menjadi bagian dari masa depan generasi bangsa.</p>
+  <p class="guru2026-sign">Hormat dan apresiasi dari keluarga besar PGSD FIT 💛</p>
+  <button class="guru2026-enter" id="guru2026-enter" type="button">MASUK PORTAL PGSD FIT →</button>
+  <button class="guru2026-skip" id="guru2026-skip" type="button">Lewati animasi</button>
+ </div>
+</div>
+
 
 <header class="hero">
 
@@ -1326,5 +1367,28 @@ document.querySelectorAll(
 });
 
 </script>
+
+<script id="guru2026-script">
+(function(){
+ 'use strict';
+ var overlay=document.getElementById('guru2026-overlay'); if(!overlay)return;
+ function partsWIB(){var p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Jakarta',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(new Date());var o={};p.forEach(function(x){if(x.type!=='literal')o[x.type]=x.value;});return o;}
+ var n=partsWIB(),stamp=n.year+n.month+n.day+n.hour+n.minute;
+ // WIB: aktif 24 Nov 2026 pukul 18.00 sampai 25 Nov 2026 pukul 23.59.
+ if(stamp<'202611241800'||stamp>='202611260000')return;
+ var closed=false;
+ function closeGreeting(){if(closed)return;closed=true;overlay.classList.remove('guru2026-show');overlay.setAttribute('aria-hidden','true');window.setTimeout(function(){overlay.style.display='none';},600);}
+ document.getElementById('guru2026-enter').addEventListener('click',closeGreeting);
+ document.getElementById('guru2026-skip').addEventListener('click',closeGreeting);
+ overlay.addEventListener('click',function(e){if(e.target===overlay)closeGreeting();});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!closed)closeGreeting();});
+ var colors=['#ffd166','#f7a8b8','#fff0bd','#a9d6ff','#d8b4fe','#ffffff'];
+ for(var i=0;i<54;i++){var el=document.createElement('span');el.className='guru2026-particle';el.setAttribute('aria-hidden','true');el.style.left=Math.random()*100+'%';el.style.background=colors[i%colors.length];el.style.animationDuration=4+Math.random()*5+'s';el.style.animationDelay=Math.random()*2.5+'s';el.style.setProperty('--guru2026-drift',(Math.random()-.5)*180+'px');el.style.width=5+Math.random()*6+'px';el.style.height=8+Math.random()*9+'px';overlay.appendChild(el);}
+ for(var j=0;j<12;j++){var sp=document.createElement('span');sp.className='guru2026-spark';sp.textContent='✦';sp.setAttribute('aria-hidden','true');sp.style.left=5+Math.random()*90+'%';sp.style.top=5+Math.random()*90+'%';sp.style.animationDelay=Math.random()*2+'s';overlay.appendChild(sp);}
+ overlay.style.display='flex';overlay.classList.add('guru2026-show');overlay.setAttribute('aria-hidden','false');
+ window.setTimeout(closeGreeting,12000);
+})();
+</script>
+
 </body>
 </html>
