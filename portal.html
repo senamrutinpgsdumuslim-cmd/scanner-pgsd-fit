@@ -34,8 +34,19 @@
 @keyframes guru2026-fall{to{transform:translate3d(var(--guru2026-drift),110vh,0) rotate(760deg);opacity:0}}
 @keyframes guru2026-twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
 @media(prefers-reduced-motion:reduce){#guru2026-overlay *,#guru2026-overlay *:before,#guru2026-overlay *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
-  #statUnitTerbaikCard {
+#statUnitTerbaikCard {
   display: none !important;
+}
+
+.stats-section {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.stats-section .stat-card {
+  flex: 0 1 250px;
 }
 </style>
 
