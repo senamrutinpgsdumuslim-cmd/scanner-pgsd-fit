@@ -34,6 +34,9 @@
 @keyframes guru2026-fall{to{transform:translate3d(var(--guru2026-drift),110vh,0) rotate(760deg);opacity:0}}
 @keyframes guru2026-twinkle{0%,100%{opacity:.25;transform:scale(.7)}50%{opacity:1;transform:scale(1.25)}}
 @media(prefers-reduced-motion:reduce){#guru2026-overlay *,#guru2026-overlay *:before,#guru2026-overlay *:after{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+  #statUnitTerbaikCard {
+  display: none !important;
+}
 </style>
 
 </head>
@@ -174,7 +177,10 @@
     <p>Rata-rata Kehadiran</p>
   </div>
 
-  <div class="stat-card">
+  <div class="stat-card" id="statUnitTerbaikCard">
+    <h2 id="statUnitTerbaik">-</h2>
+    <p id="labelUnitTerbaik">Unit Terbaik</p>
+  </div>
     <h2 id="statUnitTerbaik">-</h2>
     <p id="labelUnitTerbaik">Unit Terbaik</p>
   </div>
