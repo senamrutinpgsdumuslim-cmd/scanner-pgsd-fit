@@ -195,14 +195,6 @@
       <a href="Dashboard.html" class="btn-dashboard">
         Dashboard Admin
       </a>
-<a
-  href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=awards"
-  class="menu-card"
->
-  <span>🏆✨</span>
-  <strong>PGSD FIT Awards Festival 2026</strong>
-  <small>Ikuti keseruan penghargaan dan tebak unit juara!</small>
-</a>
     </div>
   </nav>
 
@@ -251,6 +243,14 @@
   <span>📋</span>
   <strong>Student Record</strong>
   <small>Riwayat kehadiran dan informasi denda</small>
+</a>
+      <a
+  href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=awards"
+  class="menu-card"
+>
+  <span>🏆✨</span>
+  <strong>PGSD FIT Awards Festival 2026</strong>
+  <small>Ikuti keseruan penghargaan dan tebak unit juara!</small>
 </a>
       <a
         href="https://senamrutinpgsdumuslim-cmd.github.io/scanner-pgsd-fit/"
