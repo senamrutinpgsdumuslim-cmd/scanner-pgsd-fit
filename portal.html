@@ -11,22 +11,7 @@
 
   <link rel="stylesheet" href="css/portal.css">
 
-<style id="penutupan-pgsdfit-styles">
-#penutupan-overlay{position:fixed;inset:0;z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;background:radial-gradient(circle at 50% 25%,rgba(113,62,157,.88),rgba(24,13,48,.98) 72%);overflow:hidden;isolation:isolate}
-#penutupan-overlay.show{display:flex;animation:penutupanFade .55s ease both}
-#penutupan-overlay .penutupan-glow{position:absolute;width:min(85vw,680px);height:min(85vw,680px);border-radius:50%;background:radial-gradient(circle,rgba(255,194,220,.22),transparent 68%);filter:blur(8px);z-index:-1;animation:penutupanPulse 3s ease-in-out infinite}
-#penutupan-overlay .penutupan-card{position:relative;width:min(680px,100%);padding:clamp(28px,6vw,54px) 24px;text-align:center;color:#fff;border:1px solid rgba(255,214,235,.55);border-radius:28px;background:linear-gradient(145deg,rgba(64,37,91,.96),rgba(30,22,62,.97));box-shadow:0 24px 90px rgba(0,0,0,.45),inset 0 0 45px rgba(255,190,220,.08);backdrop-filter:blur(12px);animation:penutupanCard .8s cubic-bezier(.2,.8,.2,1) both}
-#penutupan-overlay .penutupan-kicker{display:inline-block;padding:8px 15px;border:1px solid rgba(255,211,231,.55);border-radius:99px;color:#ffd8eb;font-size:11px;font-weight:800;letter-spacing:2px}
-#penutupan-overlay .penutupan-icon{font-size:clamp(42px,8vw,68px);margin:18px 0 8px;filter:drop-shadow(0 0 18px rgba(255,191,222,.45));animation:penutupanFloat 3s ease-in-out infinite}
-#penutupan-overlay h1{margin:8px 0 12px;font-size:clamp(29px,7vw,52px);line-height:1.12;font-weight:800;letter-spacing:-1px;background:linear-gradient(100deg,#fff,#ffc9e2,#ffe7a8);-webkit-background-clip:text;background-clip:text;color:transparent}
-#penutupan-overlay .penutupan-message{max-width:510px;margin:0 auto;color:#f8efff;font-size:clamp(14px,2.5vw,17px);line-height:1.85}
-#penutupan-overlay .penutupan-note{margin:20px 0 24px;color:#ffdbed;font-size:13px;font-weight:700;letter-spacing:.5px}
-#penutupan-overlay .penutupan-enter{border:0;border-radius:999px;padding:14px 28px;background:linear-gradient(100deg,#f4a9cf,#ffe0ee);color:#43234e;font-size:13px;font-weight:800;letter-spacing:1px;cursor:pointer;box-shadow:0 8px 28px rgba(244,169,207,.25);transition:.2s}
-#penutupan-overlay .penutupan-enter:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(244,169,207,.4)}
-#penutupan-overlay .penutupan-skip{display:block;margin:14px auto 0;border:0;background:transparent;color:rgba(255,255,255,.72);font-size:12px;cursor:pointer}
-#penutupan-overlay .penutupan-particle{position:absolute;top:-15px;width:8px;height:12px;border-radius:2px;opacity:.9;pointer-events:none;animation:penutupanFall linear forwards}
-@keyframes penutupanFade{from{opacity:0}to{opacity:1}} @keyframes penutupanCard{from{opacity:0;transform:translateY(22px) scale(.96)}to{opacity:1;transform:translateY(0) scale(1)}} @keyframes penutupanPulse{0%,100%{transform:scale(.9);opacity:.6}50%{transform:scale(1.12);opacity:1}} @keyframes penutupanFloat{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-8px) rotate(4deg)}} @keyframes penutupanFall{to{transform:translate3d(var(--drift),110vh,0) rotate(720deg);opacity:0}}
-@media(prefers-reduced-motion:reduce){#penutupan-overlay *{animation-duration:.01ms!important;animation-iteration-count:1!important}}
+<style id="pgsdfit-winners-styles">
 #statUnitTerbaikCard{display:none!important}
 .stats-section{display:flex;justify-content:center;flex-wrap:wrap;gap:20px}
 .stats-section .stat-card{flex:0 1 250px}
@@ -36,117 +21,28 @@
 .semester-award-kicker{display:inline-block;color:#a0447a;font-size:11px;font-weight:800;letter-spacing:2px;margin-bottom:10px}
 .semester-award-heading h2{margin:0 0 10px;color:#382348;font-size:clamp(25px,4vw,38px);font-weight:800}
 .semester-award-heading p{max-width:680px;margin:0 auto;color:#6d6075;line-height:1.8;font-size:14px}
-.semester-award-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.semester-award-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .semester-award-card{position:relative;overflow:hidden;padding:26px 20px;border:1px solid #ead7e8;border-radius:22px;background:linear-gradient(145deg,#fff,#fff7fc);text-align:center;box-shadow:0 12px 30px rgba(75,39,83,.08)}
 .semester-award-card:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,#c56ba0,#8d6ac8,#f0c77a)}
 .semester-award-medal{width:66px;height:66px;display:grid;place-items:center;margin:0 auto 14px;border-radius:50%;background:linear-gradient(145deg,#f9d9eb,#eee1ff);font-size:30px;box-shadow:0 7px 18px rgba(153,91,150,.16)}
 .semester-award-card h3{margin:0 0 8px;color:#492b56;font-size:19px}
 .semester-award-card .award-status{display:inline-block;margin:5px 0 12px;padding:7px 12px;border-radius:99px;background:#f4e7f3;color:#8b477e;font-size:10px;font-weight:800;letter-spacing:1px}
 .semester-award-card p{margin:0;color:#756779;font-size:13px;line-height:1.7}
-.semester-award-footer{margin:22px auto 0;text-align:center;color:#765b79;font-size:13px;font-weight:600}
+.winner-percentage{color:#8b477e;font-size:clamp(25px,4vw,32px);font-weight:800;margin-top:10px}
+.semester-award-card.grand-champion{grid-column:1/-1;background:linear-gradient(145deg,#fff8e8,#fff0c9);border-color:#e8c979}
+.semester-award-card.grand-champion:before{background:linear-gradient(90deg,#d39b27,#f5d77d,#b98219)}
+.semester-award-card.grand-champion .semester-award-medal{background:linear-gradient(145deg,#ffe7a3,#f5c84f);box-shadow:0 7px 18px rgba(180,130,30,.2)}
+.semester-award-card.grand-champion h3{color:#76500b}
+.semester-award-card.grand-champion .award-status{background:#f8e4a9;color:#76500b}
+.semester-award-card.grand-champion .winner-percentage{color:#94620a;font-size:clamp(27px,5vw,38px);font-weight:800;margin-top:10px}
+.semester-award-footer{margin:22px auto 0;text-align:center;color:#765b79;font-size:13px;font-weight:600;line-height:1.8}
 .semester-award-footer strong{color:#9b4b83}
-@media(max-width:760px){.semester-award-grid{grid-template-columns:1fr;max-width:440px;margin:0 auto}.semester-award-card{padding:23px 18px}}
-  /* FINAL SENAM COUNTDOWN */
-.final-countdown-section {
-  padding: 65px 20px;
-  background: linear-gradient(135deg, #28143f, #583276, #9b5d91);
-  text-align: center;
-  color: white;
-}
-
-.final-countdown-wrap {
-  max-width: 900px;
-  margin: auto;
-}
-
-.final-countdown-label {
-  color: #ffd5eb;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 3px;
-}
-
-.final-countdown-section h2 {
-  font-size: clamp(27px, 5vw, 43px);
-  margin: 14px 0 10px;
-  font-weight: 800;
-}
-
-.final-countdown-section p {
-  color: #f5e8fa;
-  line-height: 1.8;
-  font-size: 14px;
-}
-
-.final-countdown-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 13px;
-  max-width: 650px;
-  margin: 32px auto;
-}
-
-.final-countdown-box {
-  padding: 22px 8px;
-  border: 1px solid rgba(255,255,255,.25);
-  border-radius: 18px;
-  background: rgba(255,255,255,.12);
-  backdrop-filter: blur(8px);
-}
-
-.final-countdown-number {
-  display: block;
-  font-size: clamp(27px, 6vw, 43px);
-  font-weight: 800;
-  color: #ffe0ef;
-  font-variant-numeric: tabular-nums;
-}
-
-.final-countdown-unit {
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 1.5px;
-  color: #ead9f5;
-}
-
-.final-countdown-footer {
-  color: #ffe0ef !important;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-@media(max-width:500px) {
-  .final-countdown-grid {
-    gap: 7px;
-  }
-
-  .final-countdown-box {
-    padding: 17px 4px;
-    border-radius: 13px;
-  }
-
-  .final-countdown-unit {
-    font-size: 8px;
-  }
-}
+@media(max-width:760px){.semester-award-grid{grid-template-columns:1fr;max-width:440px;margin:0 auto}.semester-award-card{padding:23px 18px}.semester-award-card.grand-champion{grid-column:auto}}
 </style>
 
 </head>
 
 <body>
-
-<div id="penutupan-overlay" role="dialog" aria-modal="true" aria-labelledby="penutupan-title" aria-describedby="penutupan-desc" aria-hidden="true">
-  <div class="penutupan-glow" aria-hidden="true"></div>
-  <div class="penutupan-card">
-    <span class="penutupan-kicker">MOMEN SPESIAL PGSD FIT 2026</span>
-    <div class="penutupan-icon" aria-hidden="true">🏆💜✨</div>
-    <h1 id="penutupan-title">Satu Semester, Banyak Cerita!</h1>
-    <p class="penutupan-message" id="penutupan-desc">Perjalanan Senam Rutin PGSD semester ini segera mencapai garis akhir. Terima kasih telah bergerak, hadir, dan tumbuh bersama. Namun… ada penghargaan istimewa yang sedang menanti untuk diumumkan.</p>
-    <p class="penutupan-note">TIGA ANGKATAN. TIGA PENGHARGAAN. SIAPA YANG AKAN MENJADI JUARA?</p>
-    <button class="penutupan-enter" id="penutupan-enter" type="button">LIHAT KEJUTANNYA →</button>
-    <button class="penutupan-skip" id="penutupan-skip" type="button">Lewati animasi</button>
-  </div>
-</div>
 
 <header class="hero">
 
@@ -186,9 +82,6 @@
       <a href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=idcard">
         ID Card
       </a>
-      <a href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=awards">
-  🏆 Awards Festival
-</a>
 <a href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=student-record">
   Student Record
 </a>
@@ -245,14 +138,6 @@
   <small>Riwayat kehadiran dan informasi denda</small>
 </a>
       <a
-  href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=awards"
-  class="menu-card"
->
-  <span>🏆✨</span>
-  <strong>PGSD FIT Awards Festival 2026</strong>
-  <small>Ikuti keseruan penghargaan dan tebak unit juara!</small>
-</a>
-      <a
         href="https://senamrutinpgsdumuslim-cmd.github.io/scanner-pgsd-fit/"
         class="menu-card"
       >
@@ -264,55 +149,6 @@
     </div>
   </div>
 </header>
-<!-- FINAL SENAM COUNTDOWN -->
-<section class="final-countdown-section">
-
-  <div class="final-countdown-wrap">
-
-    <span class="final-countdown-label">
-      THE FINAL MOVE • PGSD FIT 2026
-    </span>
-
-    <h2>Menuju Senam Terakhir!</h2>
-
-    <p>
-      Satu semester penuh cerita, kebersamaan,
-      dan semangat. Mari tutup perjalanan ini
-      dengan momen yang tak terlupakan.
-    </p>
-
-    <div class="final-countdown-grid">
-
-      <div class="final-countdown-box">
-        <span class="final-countdown-number" id="countDays">00</span>
-        <span class="final-countdown-unit">HARI</span>
-      </div>
-
-      <div class="final-countdown-box">
-        <span class="final-countdown-number" id="countHours">00</span>
-        <span class="final-countdown-unit">JAM</span>
-      </div>
-
-      <div class="final-countdown-box">
-        <span class="final-countdown-number" id="countMinutes">00</span>
-        <span class="final-countdown-unit">MENIT</span>
-      </div>
-
-      <div class="final-countdown-box">
-        <span class="final-countdown-number" id="countSeconds">00</span>
-        <span class="final-countdown-unit">DETIK</span>
-      </div>
-
-    </div>
-
-    <p class="final-countdown-footer" id="countdownMessage">
-      RABU • 2 DESEMBER 2026 • 08.00 WIB
-    </p>
-
-  </div>
-
-</section>
-
 <!-- =====================================================
      STATISTIK
      ===================================================== -->
@@ -345,40 +181,41 @@
 <section class="semester-award-section" id="penghargaan">
   <div class="semester-award-wrap">
     <div class="semester-award-heading">
-<span class="semester-award-kicker">
-  PGSD FIT DISCIPLINE AWARDS 2026
-</span>
-
-<h2>Celebrating the Most Disciplined Units</h2>
-      <p>
-  Satu semester penuh perjuangan, kekompakan,
-  dan konsistensi. Saatnya memberikan apresiasi
-  kepada unit-unit yang telah menunjukkan
-  kedisiplinan luar biasa. Siapakah yang akan
-  mendapatkan penghargaan istimewa tahun ini?
-</p>
+      <span class="semester-award-kicker">APRESIASI AKHIR SEMESTER • PGSD FIT 2026</span>
+      <h2>Selamat kepada 4 Unit Paling Disiplin!</h2>
+      <p>Terima kasih atas konsistensi dan partisipasi seluruh mahasiswa dalam Senam Rutin PGSD. Berikut unit-unit penerima penghargaan berdasarkan rekapitulasi persentase kehadiran selama semester ini.</p>
     </div>
     <div class="semester-award-grid">
       <article class="semester-award-card">
         <div class="semester-award-medal" aria-hidden="true">🥇</div>
-        <h3>Angkatan 2024</h3>
-        <span class="award-status">NAMA UNIT DIRAHASIAKAN</span>
-        <p>Unit paling terdisiplin Angkatan 2024 akan segera terungkap.</p>
+        <h3>Angkatan 2024 • Unit A</h3>
+        <span class="award-status">UNIT TERDISIPLIN ANGKATAN 2024</span>
+        <p>Persentase kehadiran</p>
+        <div class="winner-percentage">79,50%</div>
       </article>
       <article class="semester-award-card">
-        <div class="semester-award-medal" aria-hidden="true">🏆</div>
-        <h3>Angkatan 2025</h3>
-        <span class="award-status">NAMA UNIT DIRAHASIAKAN</span>
-        <p>Siapa yang berhasil menjaga konsistensi hingga akhir semester?</p>
+        <div class="semester-award-medal" aria-hidden="true">🏅</div>
+        <h3>Angkatan 2026 • Unit F</h3>
+        <span class="award-status">UNIT TERDISIPLIN ANGKATAN 2026</span>
+        <p>Persentase kehadiran</p>
+        <div class="winner-percentage">88,52%</div>
       </article>
       <article class="semester-award-card">
-        <div class="semester-award-medal" aria-hidden="true">🥇</div>
-        <h3>Angkatan 2026</h3>
-        <span class="award-status">NAMA UNIT DIRAHASIAKAN</span>
-        <p>Akankah unitmu menjadi yang paling disiplin tahun ini?</p>
+        <div class="semester-award-medal" aria-hidden="true">🏅</div>
+        <h3>Angkatan 2026 • Unit C</h3>
+        <span class="award-status">UNIT TERDISIPLIN ANGKATAN 2026</span>
+        <p>Persentase kehadiran</p>
+        <div class="winner-percentage">88,51%</div>
+      </article>
+      <article class="semester-award-card grand-champion">
+        <div class="semester-award-medal" aria-hidden="true">👑</div>
+        <h3>Angkatan 2025 • Unit F</h3>
+        <span class="award-status">GRAND CHAMPION PGSD FIT 2026</span>
+        <p>Persentase kehadiran tertinggi dari seluruh unit Angkatan 2024, 2025, dan 2026.</p>
+        <div class="winner-percentage">89,01%</div>
       </article>
     </div>
-    <p class="semester-award-footer">Pantau terus portal resmi PGSD FIT. <strong>Pengumuman pemenang segera hadir!</strong> ✨</p>
+    <p class="semester-award-footer">Selamat kepada seluruh penerima penghargaan. Terima kasih kepada semua mahasiswa yang telah menjadi bagian dari Senam Rutin PGSD semester ini.<br><strong>Sampai bertemu kembali di semester berikutnya!</strong> 💜</p>
   </div>
 </section>
 
@@ -1444,13 +1281,6 @@ document.addEventListener(
       🏠
       <span>Home</span>
     </a>
-<a
-  href="https://script.google.com/macros/s/AKfycbzQvc2HJKWgkX_sHiUodSwbc31wW86wUkkv26Fyfw0h95KqbixA3mKuFMejRbpR2v0s/exec?page=awards"
-  class="side-menu-item"
->
-  🏆
-  <span>PGSD FIT Awards Festival</span>
-</a>
     <a href="#tentang" class="side-menu-item">
       ℹ️
       <span>Tentang PGSD FIT</span>
@@ -1583,91 +1413,5 @@ document.querySelectorAll(
 
 </script>
 
-<script id="penutupan-pgsdfit-script">
-(function(){
-  'use strict';
-  var overlay=document.getElementById('penutupan-overlay');
-  if(!overlay)return;
-  var closed=false;
-  function closeGreeting(){
-    if(closed)return;
-    closed=true;
-    overlay.classList.remove('show');
-    overlay.setAttribute('aria-hidden','true');
-    window.setTimeout(function(){overlay.style.display='none';},600);
-  }
-  var enter=document.getElementById('penutupan-enter');
-  var skip=document.getElementById('penutupan-skip');
-  if(enter)enter.addEventListener('click',closeGreeting);
-  if(skip)skip.addEventListener('click',closeGreeting);
-  overlay.addEventListener('click',function(e){if(e.target===overlay)closeGreeting();});
-  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!closed)closeGreeting();});
-  var colors=['#f7a8d0','#d9b8ff','#ffe2a8','#ffffff','#c9b6ff'];
-  for(var i=0;i<42;i++){
-    var el=document.createElement('span');
-    el.className='penutupan-particle';
-    el.setAttribute('aria-hidden','true');
-    el.style.left=Math.random()*100+'%';
-    el.style.background=colors[i%colors.length];
-    el.style.animationDuration=4+Math.random()*5+'s';
-    el.style.animationDelay=Math.random()*2+'s';
-    el.style.setProperty('--drift',(Math.random()-.5)*160+'px');
-    overlay.appendChild(el);
-  }
-  overlay.style.display='flex';
-  overlay.classList.add('show');
-  overlay.setAttribute('aria-hidden','false');
-  window.setTimeout(closeGreeting,14000);
-})();
-</script>
-<script>
-(function() {
-
-  const targetDate = new Date(
-    "2026-12-02T08:00:00+07:00"
-  ).getTime();
-
-  const days = document.getElementById("countDays");
-  const hours = document.getElementById("countHours");
-  const minutes = document.getElementById("countMinutes");
-  const seconds = document.getElementById("countSeconds");
-  const message = document.getElementById("countdownMessage");
-
-  function updateCountdown() {
-
-    const now = Date.now();
-    const distance = targetDate - now;
-
-    if (distance <= 0) {
-
-      days.textContent = "00";
-      hours.textContent = "00";
-      minutes.textContent = "00";
-      seconds.textContent = "00";
-
-      message.textContent =
-        "🎉 SAATNYA BERGERAK BERSAMA! SENAM TERAKHIR DIMULAI!";
-
-      clearInterval(timer);
-      return;
-    }
-
-    const d = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const h = Math.floor((distance / (1000 * 60 * 60)) % 24);
-    const m = Math.floor((distance / (1000 * 60)) % 60);
-    const s = Math.floor((distance / 1000) % 60);
-
-    days.textContent = String(d).padStart(2, "0");
-    hours.textContent = String(h).padStart(2, "0");
-    minutes.textContent = String(m).padStart(2, "0");
-    seconds.textContent = String(s).padStart(2, "0");
-  }
-
-  updateCountdown();
-
-  const timer = setInterval(updateCountdown, 1000);
-
-})();
-</script>
 </body>
 </html>
